@@ -1,0 +1,20 @@
+
+  .buttonContainer{
+    display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap:10px;
+margin-top:15px ;
+
+
+  }
+
+
+  .button{
+width: 45px; ;
+height: 45px; ;
+margin: 3px;
+color: rgb(149, 37, 84);
+font-size:x-large;
+
+  }
